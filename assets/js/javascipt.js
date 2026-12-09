@@ -1,3 +1,4 @@
+// fermeture et ouverture du menu Hamburger au mobile
 const liens = document.querySelectorAll(".nav-item a");
 
 liens.forEach(lien => {
@@ -6,7 +7,7 @@ liens.forEach(lien => {
         lien.classList.add("active");
     });
 });
-
+// texte de saisi 
 const texte = "Bienvenue sur mon Portfolio !";
 const element = document.querySelector("#typing");
 const curseur = document.querySelector(".cursor");

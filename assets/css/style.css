@@ -9,6 +9,7 @@ body{
     color: white;
     background-color: #020250;
 }
+
 /* barre de navigation */
 header{
     box-shadow: 0px -1px 4px 0px cyan;
@@ -26,6 +27,7 @@ header{
 .nav-link.active{
     color: rgb(0, 217, 255);
 }
+
 /* section d'accueil */
 .cursor{
     color: cyan;
@@ -36,6 +38,22 @@ header{
     50% {
         opacity: 0;
     }
+}
+
+.projets{
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.8s ease;
+}
+
+.projets:hover{
+    transform: scale(1.05);
+
+}
+
+.contact:hover{
+    background-color:rgb(25, 195, 224);
+    color: black !important;
 }
 
 .profile-badge{
@@ -51,11 +69,15 @@ header{
     box-shadow: 9px 9px 0px 2px rgb(255, 187, 0);
 }
 
-.contact:hover{
-    background-color:rgb(25, 195, 224);
-    color: black !important;
-}
 /* section a_propos */
+#profil{
+    background-color: #020225;
+}
+
+.metier{
+    box-shadow:0px 2px 19px 3px #0032ffba;
+}
+
 .card{
     background-color: #020225;
     color: white;
@@ -68,23 +90,12 @@ header{
     cursor: pointer;
 }
 
-.metier{
-    box-shadow:0px 2px 19px 3px #0032ffba;
-}
-#profil{
-    background-color: #020225;
-}
-/* section parcours */
-/* #parcours{
-    background-color: rgb(24, 24, 56);
-} */
-
+/* section projets */
 #projets{
     background-color: #020225;
 }
 
 .projet{
-
     transition: all 1s ease;
 }
 
@@ -92,15 +103,13 @@ header{
     box-shadow: 0px 2px 15px 2px cyan;
 }
 
+/* section contact */
 #contact{
     background-color: rgb(24, 24, 56);
 }
 
+/* pied de page */
 footer{
     background-color: rgb(24, 24, 56);
     border-top: 1px solid rgba(70, 70, 70, 0.342);
 }
-
-
-
-
